@@ -1,0 +1,3 @@
+﻿  gitpr6.2rek.cpp
+D:\university\gitpr6.2rek\gitpr6.2rek.cpp(49,15): warning C4244: 'argument': conversion from 'time_t' to 'unsigned int', possible loss of data
+  gitpr6.2rek.vcxproj -> D:\university\gitpr6.2rek\x64\Debug\gitpr6.2rek.exe

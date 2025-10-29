@@ -1,0 +1,7 @@
+﻿  pch.cpp
+  UnitTest2.cpp
+D:\university\gitpr6.2rek\gitpr6.2rek.cpp(49,15): warning C4244: 'argument': conversion from 'time_t' to 'unsigned int', possible loss of data
+  (compiling source file '/UnitTest2.cpp')
+  
+     Creating library D:\university\gitpr6.2rek\x64\Debug\UnitTest2.lib and object D:\university\gitpr6.2rek\x64\Debug\UnitTest2.exp
+  UnitTest2.vcxproj -> D:\university\gitpr6.2rek\x64\Debug\UnitTest2.dll

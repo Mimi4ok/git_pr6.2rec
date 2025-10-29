@@ -1,0 +1,38 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.12.35707.178 d17.12
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "gitpr6.2rek", "gitpr6.2rek.vcxproj", "{48088F9D-554C-4C15-BB14-BC776A426487}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "UnitTest2", "..\UnitTest2\UnitTest2.vcxproj", "{6A0D7459-C4CE-4C5D-8536-3C2092FBE198}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{48088F9D-554C-4C15-BB14-BC776A426487}.Debug|x64.ActiveCfg = Debug|x64
+		{48088F9D-554C-4C15-BB14-BC776A426487}.Debug|x64.Build.0 = Debug|x64
+		{48088F9D-554C-4C15-BB14-BC776A426487}.Debug|x86.ActiveCfg = Debug|Win32
+		{48088F9D-554C-4C15-BB14-BC776A426487}.Debug|x86.Build.0 = Debug|Win32
+		{48088F9D-554C-4C15-BB14-BC776A426487}.Release|x64.ActiveCfg = Release|x64
+		{48088F9D-554C-4C15-BB14-BC776A426487}.Release|x64.Build.0 = Release|x64
+		{48088F9D-554C-4C15-BB14-BC776A426487}.Release|x86.ActiveCfg = Release|Win32
+		{48088F9D-554C-4C15-BB14-BC776A426487}.Release|x86.Build.0 = Release|Win32
+		{6A0D7459-C4CE-4C5D-8536-3C2092FBE198}.Debug|x64.ActiveCfg = Debug|x64
+		{6A0D7459-C4CE-4C5D-8536-3C2092FBE198}.Debug|x64.Build.0 = Debug|x64
+		{6A0D7459-C4CE-4C5D-8536-3C2092FBE198}.Debug|x86.ActiveCfg = Debug|Win32
+		{6A0D7459-C4CE-4C5D-8536-3C2092FBE198}.Debug|x86.Build.0 = Debug|Win32
+		{6A0D7459-C4CE-4C5D-8536-3C2092FBE198}.Release|x64.ActiveCfg = Release|x64
+		{6A0D7459-C4CE-4C5D-8536-3C2092FBE198}.Release|x64.Build.0 = Release|x64
+		{6A0D7459-C4CE-4C5D-8536-3C2092FBE198}.Release|x86.ActiveCfg = Release|Win32
+		{6A0D7459-C4CE-4C5D-8536-3C2092FBE198}.Release|x86.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
